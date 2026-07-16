@@ -1,41 +1,44 @@
 package martinez;
 
- final class AudioLibro extends libro {
+public class Manga extends libro /*, MaterialDigital*/ {
+	//el error es que una clase no puede extender más de una clase.
+	// Se aplica la regla de herencia simple, que permite
+	// tener una única superclase directa
+	
+	    private int numeroTomo;
+	    private String ilustrador;
+  
+	    public Manga(String titulo, String autor, int ejemplares, int prestados, int numeroTomo, String ilustrador) {
+			super(titulo, autor, ejemplares, prestados);
+			this.numeroTomo = numeroTomo;
+			this.ilustrador = ilustrador;
+		}
+		protected Manga(Manga copia) {
+			this.numeroTomo = copia.numeroTomo;
+			this.ilustrador = copia.ilustrador;
+		}
 
-    private int duracion;
-    private String narrador;
 
-    protected AudioLibro(String titulo, String autor, int ejemplares, int prestados, int duracion, String narrador) {
-		super(titulo, autor, ejemplares, prestados);
-		this.duracion = duracion;
-		this.narrador = narrador;
-	}
-    
-    protected AudioLibro(AudioLibro copia) {
-		this.duracion = copia.duracion;
-		this.narrador = copia.narrador;
-	}
+		public int getNumeroTomo() {
+	        return numeroTomo;
+	    }
 
-    public int getDuracion() {
-        return duracion;
-    }
+	    public void setNumeroTomo(int numeroTomo) {
+	        this.numeroTomo = numeroTomo;
+	    }
 
-    public void setDuracion(int duracion) {
-        this.duracion = duracion;
-    }
+	    public String getIlustrador() {
+	        return ilustrador;
+	    }
 
-    public String getNarrador() {
-        return narrador;
-    }
+	    public void setIlustrador(String ilustrador) {
+	        this.ilustrador = ilustrador;
+	    }
 
-    public void setNarrador(String narrador) {
-        this.narrador = narrador;
-    }
-
-    @Override
-    public String toString() {
-        return "[AUDIOLIBRO] " + super.toString() +
-                ", Duración: " + duracion + " min" +
-                ", Narrador: " + narrador;
-    }
+	    @Override
+	    public String toString() {
+	        return "[MANGA] " + super.toString() +
+	                ", Tomo: " + numeroTomo +
+	                ", Ilustrador: " + ilustrador;
+	    }	   	
 }
