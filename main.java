@@ -12,10 +12,14 @@ public class main {
 
 		        AudioLibro audio2 = new AudioLibro("1984", "George Orwell",2, 600, 120, "Carlos Gómez");
 
+		        Manga mangacopia = new Manga (manga1); 
+		        
+		        
 		        // prestamos
 		        manga1.prestamo();
 		        manga1.prestamo();
 		        manga1.devolucion();
+		        
 		        manga2.prestamo();
 		        manga2.prestamo();
 		        manga2.devolucion();
@@ -23,6 +27,7 @@ public class main {
 		        audio1.prestamo();
 		        audio1.prestamo();
 		        audio1.devolucion();
+		        
 		        audio2.prestamo();
 		        audio2.prestamo();
 		        audio2.devolucion();
