@@ -10,7 +10,11 @@ package martinez;
 		this.duracion = duracion;
 		this.narrador = narrador;
 	}
-
+    
+    protected AudioLibro(AudioLibro copia) {
+		this.duracion = copia.duracion;
+		this.narrador = copia.narrador;
+	}
 
     public int getDuracion() {
         return duracion;
@@ -35,5 +39,3 @@ package martinez;
                 ", Narrador: " + narrador;
     }
 }
-	  
-
